@@ -41,7 +41,9 @@
 <header>
   <div class="container">
     <nav>
-      <div class="logo">Tributech</div>
+      <div class="logo">
+        <img src="/assets/logo.svg" alt="Tributech" style="height: 40px; width: auto;">
+      </div>
       <button class="menu-toggle">
         <span></span>
         <span></span>
@@ -74,6 +76,230 @@
     </div>
   </div>
 </section>
+
+<!-- ============================================
+     CARROSSEL DE MAPAS GEOESPACIAIS
+     ============================================ -->
+<section class="section" style="background: #F5F5F5;">
+  <div class="container">
+    <h2 style="text-align: center; margin-bottom: 2rem;">Visualização Geoespacial de Maringá</h2>
+    <p style="text-align: center; color: #666; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+      Veja como as soluções Tributech capturam e analisam dados territoriais de uma cidade. Navegue pelas 4 camadas geoespaciais:
+    </p>
+    
+    <div class="carousel-wrapper">
+      <div class="carousel-container">
+        
+        <!-- SLIDE 1: Mapa de Vias -->
+        <div class="carousel-slide active">
+          <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="800" fill="#F5F3E8"/>
+            <line x1="100" y1="50" x2="100" y2="750" stroke="#B8860B" stroke-width="8"/>
+            <line x1="300" y1="50" x2="300" y2="750" stroke="#B8860B" stroke-width="8"/>
+            <line x1="500" y1="50" x2="500" y2="750" stroke="#B8860B" stroke-width="8"/>
+            <line x1="700" y1="50" x2="700" y2="750" stroke="#B8860B" stroke-width="8"/>
+            <line x1="50" y1="150" x2="750" y2="150" stroke="#B8860B" stroke-width="8"/>
+            <line x1="50" y1="350" x2="750" y2="350" stroke="#B8860B" stroke-width="8"/>
+            <line x1="50" y1="550" x2="750" y2="550" stroke="#B8860B" stroke-width="6"/>
+            <line x1="50" y1="700" x2="750" y2="700" stroke="#B8860B" stroke-width="8"/>
+            <line x1="200" y1="100" x2="200" y2="700" stroke="#D4A574" stroke-width="4"/>
+            <line x1="400" y1="100" x2="400" y2="700" stroke="#D4A574" stroke-width="4"/>
+            <line x1="600" y1="100" x2="600" y2="700" stroke="#D4A574" stroke-width="4"/>
+            <line x1="50" y1="250" x2="750" y2="250" stroke="#D4A574" stroke-width="4"/>
+            <line x1="50" y1="450" x2="750" y2="450" stroke="#D4A574" stroke-width="4"/>
+            <line x1="50" y1="600" x2="750" y2="600" stroke="#D4A574" stroke-width="4"/>
+            <circle cx="300" cy="350" r="15" fill="#FF6B35" opacity="0.8"/>
+            <circle cx="500" cy="550" r="15" fill="#FF6B35" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <!-- SLIDE 2: Mapa Satélite -->
+        <div class="carousel-slide">
+          <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="satellite" patternUnits="userSpaceOnUse" width="20" height="20">
+                <rect width="20" height="20" fill="#5A6B4D"/>
+                <rect x="0" y="0" width="10" height="10" fill="#4A5A3D"/>
+                <rect x="10" y="10" width="10" height="10" fill="#4A5A3D"/>
+              </pattern>
+            </defs>
+            <rect width="800" height="800" fill="#6B8A4D"/>
+            <rect width="800" height="800" fill="url(#satellite)" opacity="0.6"/>
+            <rect x="80" y="80" width="640" height="640" fill="#6B7A8A" opacity="0.4"/>
+            <line x1="100" y1="50" x2="100" y2="750" stroke="#222" stroke-width="6"/>
+            <line x1="300" y1="50" x2="300" y2="750" stroke="#222" stroke-width="6"/>
+            <line x1="500" y1="50" x2="500" y2="750" stroke="#222" stroke-width="6"/>
+            <line x1="700" y1="50" x2="700" y2="750" stroke="#222" stroke-width="6"/>
+            <line x1="50" y1="150" x2="750" y2="150" stroke="#222" stroke-width="6"/>
+            <line x1="50" y1="350" x2="750" y2="350" stroke="#222" stroke-width="6"/>
+            <line x1="50" y1="550" x2="750" y2="550" stroke="#222" stroke-width="4"/>
+            <line x1="50" y1="700" x2="750" y2="700" stroke="#222" stroke-width="6"/>
+            <circle cx="200" cy="200" r="40" fill="#4A8C3D" opacity="0.7"/>
+            <circle cx="600" cy="600" r="35" fill="#4A8C3D" opacity="0.7"/>
+            <rect x="400" y="100" width="100" height="80" fill="#5A9C4D" opacity="0.6"/>
+          </svg>
+        </div>
+
+        <!-- SLIDE 3: Mapa de Arborização -->
+        <div class="carousel-slide">
+          <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="800" fill="#E8F5E9"/>
+            <line x1="100" y1="50" x2="100" y2="750" stroke="#BDBDBD" stroke-width="6"/>
+            <line x1="300" y1="50" x2="300" y2="750" stroke="#BDBDBD" stroke-width="6"/>
+            <line x1="500" y1="50" x2="500" y2="750" stroke="#BDBDBD" stroke-width="6"/>
+            <line x1="700" y1="50" x2="700" y2="750" stroke="#BDBDBD" stroke-width="6"/>
+            <line x1="50" y1="150" x2="750" y2="150" stroke="#BDBDBD" stroke-width="6"/>
+            <line x1="50" y1="350" x2="750" y2="350" stroke="#BDBDBD" stroke-width="6"/>
+            <line x1="50" y1="550" x2="750" y2="550" stroke="#BDBDBD" stroke-width="4"/>
+            <line x1="50" y1="700" x2="750" y2="700" stroke="#BDBDBD" stroke-width="6"/>
+            <circle cx="150" cy="120" r="8" fill="#1B5E20"/>
+            <circle cx="180" cy="140" r="7" fill="#2E7D32"/>
+            <circle cx="210" cy="130" r="8" fill="#1B5E20"/>
+            <circle cx="240" cy="150" r="7" fill="#2E7D32"/>
+            <circle cx="270" cy="135" r="8" fill="#1B5E20"/>
+            <circle cx="120" cy="250" r="6" fill="#558B2F"/>
+            <circle cx="160" cy="280" r="6" fill="#689F38"/>
+            <circle cx="200" cy="270" r="6" fill="#558B2F"/>
+            <circle cx="240" cy="290" r="6" fill="#689F38"/>
+            <circle cx="280" cy="260" r="6" fill="#558B2F"/>
+            <circle cx="320" cy="285" r="6" fill="#689F38"/>
+            <circle cx="450" cy="100" r="5" fill="#7CB342"/>
+            <circle cx="480" cy="130" r="5" fill="#9CCC65"/>
+            <circle cx="510" cy="110" r="5" fill="#7CB342"/>
+            <circle cx="540" cy="140" r="5" fill="#9CCC65"/>
+            <circle cx="600" cy="450" r="4" fill="#AED581"/>
+            <circle cx="630" cy="470" r="4" fill="#AED581"/>
+            <circle cx="660" cy="455" r="4" fill="#AED581"/>
+            <circle cx="200" cy="200" r="35" fill="#1B5E20" opacity="0.8"/>
+            <circle cx="600" cy="600" r="30" fill="#2E7D32" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <!-- SLIDE 4: Mapa de Lotes (Polígonos Cadastrais) -->
+        <div class="carousel-slide">
+          <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="800" fill="#F5F5F5"/>
+            <rect x="80" y="70" width="90" height="90" fill="#E3F2FD" stroke="#1976D2" stroke-width="1.5"/>
+            <text x="105" y="125" font-size="8" fill="#0D47A1" text-anchor="middle">Q-01</text>
+            <polygon points="190,70 280,90 275,160 185,150" fill="#FCE4EC" stroke="#C2185B" stroke-width="1.5"/>
+            <text x="225" y="115" font-size="8" fill="#880E4F" text-anchor="middle">Q-02</text>
+            <rect x="300" y="70" width="85" height="85" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="1.5"/>
+            <text x="337" y="125" font-size="8" fill="#4A148C" text-anchor="middle">Q-03</text>
+            <rect x="410" y="70" width="95" height="85" fill="#E0F2F1" stroke="#00796B" stroke-width="1.5"/>
+            <text x="455" y="125" font-size="8" fill="#004D40" text-anchor="middle">Q-04</text>
+            <rect x="530" y="70" width="90" height="90" fill="#FFF3E0" stroke="#E65100" stroke-width="1.5"/>
+            <text x="570" y="125" font-size="8" fill="#BF360C" text-anchor="middle">Q-05</text>
+            <line x1="100" y1="50" x2="100" y2="750" stroke="#000" stroke-width="4" opacity="0.8"/>
+            <line x1="300" y1="50" x2="300" y2="750" stroke="#000" stroke-width="4" opacity="0.8"/>
+            <line x1="500" y1="50" x2="500" y2="750" stroke="#000" stroke-width="4" opacity="0.8"/>
+            <line x1="700" y1="50" x2="700" y2="750" stroke="#000" stroke-width="4" opacity="0.8"/>
+            <line x1="50" y1="150" x2="750" y2="150" stroke="#000" stroke-width="3" opacity="0.8"/>
+            <line x1="50" y1="300" x2="750" y2="300" stroke="#000" stroke-width="3" opacity="0.8"/>
+            <line x1="50" y1="450" x2="750" y2="450" stroke="#000" stroke-width="3" opacity="0.8"/>
+            <line x1="50" y1="600" x2="750" y2="600" stroke="#000" stroke-width="3" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <!-- Labels -->
+        <div style="position: absolute; top: 20px; right: 20px; background: rgba(31, 58, 82, 0.9); color: white; padding: 12px 16px; border-radius: 8px; font-size: 14px; font-weight: 600; z-index: 5;">
+          <div id="slideLabel">Vias Públicas</div>
+        </div>
+
+        <!-- Navegação -->
+        <button style="position: absolute; top: 50%; transform: translateY(-50%); left: 10px; background: rgba(31, 58, 82, 0.7); color: white; border: none; width: 50px; height: 50px; font-size: 24px; cursor: pointer; border-radius: 0 8px 8px 0; z-index: 10;" onclick="prevMapSlide()">&#10094;</button>
+        <button style="position: absolute; top: 50%; transform: translateY(-50%); right: 10px; background: rgba(31, 58, 82, 0.7); color: white; border: none; width: 50px; height: 50px; font-size: 24px; cursor: pointer; border-radius: 8px 0 0 8px; z-index: 10;" onclick="nextMapSlide()">&#10095;</button>
+
+        <!-- Indicadores -->
+        <div style="position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; z-index: 10;">
+          <button class="map-indicator active" onclick="goToMapSlide(0)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); border: 2px solid white; cursor: pointer; transition: all 0.3s;"></button>
+          <button class="map-indicator" onclick="goToMapSlide(1)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); border: 2px solid white; cursor: pointer; transition: all 0.3s;"></button>
+          <button class="map-indicator" onclick="goToMapSlide(2)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); border: 2px solid white; cursor: pointer; transition: all 0.3s;"></button>
+          <button class="map-indicator" onclick="goToMapSlide(3)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); border: 2px solid white; cursor: pointer; transition: all 0.3s;"></button>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      .carousel-wrapper {
+        position: relative;
+        width: 100%;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        margin-bottom: 2rem;
+      }
+
+      .carousel-container {
+        position: relative;
+        width: 100%;
+        padding-bottom: 100%;
+        overflow: hidden;
+      }
+
+      .carousel-slide {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 0.5s ease-in-out;
+      }
+
+      .carousel-slide.active {
+        opacity: 1;
+      }
+
+      .carousel-slide svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .map-indicator.active {
+        background: #0FA896 !important;
+        border-color: #0FA896 !important;
+        width: 16px !important;
+        height: 16px !important;
+      }
+    </style>
+  </div>
+</section>
+
+<script>
+  let currentMapSlide = 0;
+  const mapSlides = document.querySelectorAll('.carousel-slide');
+  const mapIndicators = document.querySelectorAll('.map-indicator');
+  const mapLabels = ['Vias Públicas', 'Satélite (NDVI)', 'Arborização', 'Lotes Cadastrais'];
+
+  function showMapSlide(n) {
+    mapSlides.forEach(slide => slide.classList.remove('active'));
+    mapIndicators.forEach(ind => ind.classList.remove('active'));
+    
+    mapSlides[n].classList.add('active');
+    mapIndicators[n].classList.add('active');
+    document.getElementById('slideLabel').textContent = mapLabels[n];
+  }
+
+  function nextMapSlide() {
+    currentMapSlide = (currentMapSlide + 1) % mapSlides.length;
+    showMapSlide(currentMapSlide);
+  }
+
+  function prevMapSlide() {
+    currentMapSlide = (currentMapSlide - 1 + mapSlides.length) % mapSlides.length;
+    showMapSlide(currentMapSlide);
+  }
+
+  function goToMapSlide(n) {
+    currentMapSlide = n;
+    showMapSlide(currentMapSlide);
+  }
+
+  // Auto-advance
+  setInterval(nextMapSlide, 5000);
+</script>
 
 <!-- ============================================
      STATS
