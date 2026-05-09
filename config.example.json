@@ -1,0 +1,77 @@
+{
+  "site": {
+    "name": "Tributech",
+    "domain": "https://tributech.com.br",
+    "email": "contato@tributech.com.br",
+    "phone": "(44) 99181-3026"
+  },
+  "analytics": {
+    "google_analytics": {
+      "id": "G-XXXXXXXXXX",
+      "description": "Obtenha em https://analytics.google.com",
+      "file": "js/analytics.js",
+      "line": 8
+    },
+    "microsoft_clarity": {
+      "id": "SEU_ID_CLARITY",
+      "description": "Obtenha em https://clarity.microsoft.com",
+      "file": "js/analytics.js",
+      "lines": [35, 45]
+    },
+    "meta_pixel": {
+      "id": "SEU_PIXEL_ID_META",
+      "description": "Obtenha em https://business.facebook.com/pixels",
+      "file": "js/analytics.js",
+      "line": 60
+    },
+    "linkedin_insight": {
+      "partner_id": "SEU_PARTNER_ID_LINKEDIN",
+      "conversion_id": "SEU_CONVERSION_ID_LINKEDIN",
+      "description": "Obtenha em https://www.linkedin.com/campaignmanager",
+      "file": "js/analytics.js",
+      "lines": [78, 95]
+    }
+  },
+  "forms": {
+    "formspree": {
+      "id": "SEU_FORMSPREE_ID",
+      "description": "Obtenha em https://formspree.io - exemplo: f/abc123xyz",
+      "file": "js/analytics.js",
+      "line": 282,
+      "note": "Sem isso, formulário não funciona"
+    }
+  },
+  "deployment": {
+    "vercel": {
+      "command": "npm install -g vercel && vercel",
+      "instructions": "Escolha seu GitHub repo durante setup"
+    },
+    "netlify": {
+      "url": "https://netlify.com",
+      "instructions": "Clique 'New site from Git', selecione repo, deploy automático"
+    },
+    "github_pages": {
+      "url": "https://github.com/trib2026/tributech/settings/pages",
+      "instructions": "Source: main branch, Salve"
+    }
+  },
+  "seo": {
+    "keywords": [
+      "gestão pública",
+      "tributação municipal",
+      "arrecadação",
+      "geotecnologia",
+      "modernização cidades",
+      "regularização propriedades",
+      "IPTU",
+      "ITBI",
+      "ISS"
+    ],
+    "meta_description": "Tributech - Modernização de Gestão Pública Municipal com Soluções em Arrecadação, Território e Planejamento Urbano"
+  },
+  "team": {
+    "email": "leandro.barco@tributech.com.br",
+    "github_username": "trib2026",
+    "repository": "https://github.com/trib2026/tributech"
+  }
+}
